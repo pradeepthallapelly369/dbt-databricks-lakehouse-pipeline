@@ -16,3 +16,7 @@ push_all_repos.*
 .vscode/
 .idea/
 .DS_Store
+venv
+.venv
+*.db
+*.sqlite*
